@@ -1,3 +1,16 @@
-chroma_db/ 
-__pycache__/ 
-config.py 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Vector database
+chroma_db/
+
+# Temporary files
+*.tmp
